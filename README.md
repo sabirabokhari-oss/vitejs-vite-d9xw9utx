@@ -1,32 +1,56 @@
-# React + TypeScript + Vite
+he full list of rules and categories.# 🌊 SeaDNA
+### Unlocking the Secrets of Our Oceans Through Data
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**SeaDNA** is an ocean intelligence platform designed to make complex marine and environmental data accessible, understandable and actionable.
 
-Currently, two official plugins are available:
+Developed for the **Tatweer Hackathon**, SeaDNA focuses on Abu Dhabi's marine ecosystems and aims to help ocean enthusiasts, researchers, marine technicians, businesses and conservation practitioners better understand and protect marine biodiversity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌍 The Problem
 
-## React Compiler
+Large amounts of valuable marine data are available through open-data platforms. However, this information is often fragmented across different sources, technically complex and difficult for non-specialists to interpret.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This creates a gap between the availability of marine data and its practical use in protecting our oceans.
 
-## Expanding the Oxlint configuration
+## 💡 Our Solution
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+SeaDNA brings marine datasets together in one accessible platform, transforming scientific information into interactive visualisations and understandable insights.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Our goal is to make marine intelligence accessible to everyone, not just marine scientists and data specialists.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🐠 Key Features
+
+- **Interactive Ocean Map:** Explore Abu Dhabi's marine environments and habitats.
+- **Marine Biodiversity Explorer:** Discover marine species and recorded observations.
+- **Ecosystem Intelligence:** Understand mangroves, seagrass meadows, coral reefs and protected marine areas.
+- **AI Ocean Assistant:** Translate complex environmental information into simple explanations and potential conservation actions.
+
+## 📍 Initial Focus: Abu Dhabi, UAE
+
+SeaDNA begins with Abu Dhabi as its pilot region, focusing on its unique Arabian Gulf ecosystems.
+
+Potential areas of exploration include:
+- Mangrove ecosystems
+- Seagrass meadows
+- Coral reefs
+- Marine protected areas
+- Marine biodiversity
+
+## 🔬 Data Sources
+
+We aim to integrate open and authoritative datasets from:
+
+- Abu Dhabi Spatial Data Infrastructure
+- Environment Agency – Abu Dhabi (EAD)
+- GBIF (Global Biodiversity Information Facility)
+- EMODnet
+- Global Fishing Watch
+
+## 🎯 Our Mission
+
+To bridge the gap between marine data and real-world action by empowering people with the knowledge and tools to understand, monitor and protect marine ecosystems.
+
+**Making ocean data understandable, so we can make ocean protection possible.**
+
+---
+
+*SeaDNA — Tatweer Hackathon Project | Abu Dhabi, UAE*
